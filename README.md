@@ -4,9 +4,9 @@
 
 ## 📌 About Me
 - 🎓 CSE undergrad at **VIT-AP University** (8.2 CGPA)
-- 🛠️ Building **Android apps**, **web tools**, **Chrome extensions**, and **ESP32 hardware prototypes**
+- 🛠️ Building **Android apps**, **web tools**, **Chrome extensions**, and **working prototypes**
 - 💻 Practicing DSA & competitive programming in **Java** and **Python** on LeetCode
-- 🎨 Community contributor at **GDG on Campus, VIT-AP**
+- 🎨 Member of competitive programming team at **GDG on Campus, VIT-AP**
 
 ## 🚀 Featured Projects
 - **[AI-CALLER-PA](https://github.com/Gowtham8714/AI-CALLER-PA)** (`Kotlin · Python · Firebase · FCM`) — Android personal call assistant that screens incoming calls when busy and rings through immediately for urgent ones.
