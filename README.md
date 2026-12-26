@@ -70,11 +70,10 @@ I build practical software and hardware prototypes—from Android utilities and 
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0F172A?style=for-the-badge&logo=google&logoColor=38BDF8)
 
 ---
-
 ### Activity
 
 <div align="center">
   <a href="https://leetcode.com/u/gowthamallu_6/">
-    <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=dark&font=Inter&ext=heatmap" width="460" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=transparent&font=Inter&ext=heatmap&border=0" width="460" alt="LeetCode Stats" />
   </a>
 </div>
