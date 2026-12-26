@@ -45,7 +45,7 @@ I build practical software and hardware prototypes—from Android utilities and 
 | **GDG on Campus, VIT-AP** | Contributed graphic assets for campus tech events and participated in the GSoC Mentorship Session |
 | **Bleep Education** | Completed technical mentorship program and earned certification |
 | **Competitive Programming** | Consistent DSA practice on LeetCode in Java and Python, auto-synced to GitHub via LeetSync |
-| **Academics** | 8.5 GPA in 1st Semester B.Tech CSE (VIT-AP) · 922/1000 Intermediate (FIITJEE) · 451/500 Class X (CBSE) |
+| **Academics** | 8.2 GPA in 1st Semester B.Tech CSE (VIT-AP) · 922/1000 Intermediate (FIITJEE) · 451/500 Class X (CBSE) |
 
 ---
 
