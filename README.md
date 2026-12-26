@@ -36,10 +36,6 @@
 </p>
 
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=gowtham8714&theme=github-dark&mode=dark" alt="gowtham8714's Activity Graph" />
-</p>
-
-<p align="center">
   <a href="https://leetcode.com/u/gowthamallu_6/">
     <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=transparent&font=Inter&ext=heatmap&border=0" width="460" alt="LeetCode Stats" />
   </a>
