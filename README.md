@@ -1,79 +1,57 @@
-<div align="center">
-  <img src="./banner.svg" alt="Gowtham Allu" width="100%" />
-</div>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Gowtham Allu</h1>
 
-<br/>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Gowtham8714&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="165" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowtham8714&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top Languages" />
-</div>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<br/>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gowtham8714"><img src="https://www.gitskins.com/api/section/stats?username=gowtham8714&theme=github-dark&mode=dark" alt="gowtham8714's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=gowtham8714&theme=nightowl&hide_border=true&cache_seconds=86400" alt="gowtham8714's GitHub Streak" width="49%" />
+</p>
 
-I build practical software and hardware prototypes—from Android utilities and Manifest V3 Chrome extensions to ESP32 wireless-charging rovers. Focused on clean architecture, real-world usability, and algorithmic problem-solving in Java and Python.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=gowtham8714&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=gowtham8714&theme=github-dark&mode=dark" alt="Gowtham Allu's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=gowtham8714&theme=github-dark&mode=dark" alt="gowtham8714's Activity Graph" />
+</p>
 
----
+## 🛠️ Languages & Tools
 
-### Featured Projects
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-**[AI-CALLER-PA](https://github.com/Gowtham8714/AI-CALLER-PA)**  
-`Kotlin` · `Python` · `Firebase` · `FCM`
-> Android personal call assistant that screens incoming calls when busy, logs context via a Python/Firebase backend, and rings through immediately for urgent interruptions.
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-**Allu's Home Stream**  
-`Android` · `Kotlin` · `MJPEG` · `Local Wi-Fi`
-> Live-streaming security camera app engineered to repurpose a broken-display smartphone, streaming directly to a Smart TV browser with live battery telemetry and a 45-minute thermal cooldown timer.
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-**RailScan**  
-`JavaScript` · `Firebase Realtime Database` · `QR Navigation`
-> Interactive railway station navigation and platform info web prototype modeled on Visakhapatnam Junction, synced in real time across 6 physical QR checkpoints.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-**Dynamic Wireless Charging Rover**  
-`ESP32` · `TB6612FNG` · `INA219` · `I2C LCD`
-> 4-wheel mobile rover with inductive wireless power transfer, live current/voltage sensing, and a self-hosted Wi-Fi Access Point control dashboard.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-### Achievements & Milestones
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-| Milestone | Details |
-| :--- | :--- |
-| **Deloitte Australia Data Analytics Simulation** | Completed Forage simulation — built a Tableau dashboard and forensic Excel data classification (Dec 2026) |
-| **Hackathons** | Participated in Adobe University Hackathon 2026, Tech Horizon 2.0, and BLACKBOX (CodeChef VIT Chennai) |
-| **GDG on Campus, VIT-AP** | Contributed graphic assets for campus tech events and participated in the GSoC Mentorship Session |
-| **Bleep Education** | Completed technical mentorship program and earned certification |
-| **Competitive Programming** | Consistent DSA practice on LeetCode in Java and Python, auto-synced to GitHub via LeetSync |
-| **Academics** | 8.2 CGPA in B.Tech CSE (VIT-AP) · 922/1000 Intermediate (FIITJEE) · 451/500 Class X (CBSE) |
-
----
-
-### Tech Stack
-
-**Languages**  
-![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=38BDF8)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
-![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=for-the-badge&logo=kotlin&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=38BDF8)
-
-**Mobile, Web & Data**  
-![Android Studio](https://img.shields.io/badge/Android_Studio-0F172A?style=for-the-badge&logo=androidstudio&logoColor=38BDF8)
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=38BDF8)
-![Chrome Extensions](https://img.shields.io/badge/Manifest_V3-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)
-![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge&logo=tableau&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8)
-
-**Hardware & Computer Vision**  
-![ESP32](https://img.shields.io/badge/ESP32-0F172A?style=for-the-badge&logo=espressif&logoColor=38BDF8)
-![Arduino](https://img.shields.io/badge/Arduino-0F172A?style=for-the-badge&logo=arduino&logoColor=38BDF8)
-![OpenCV](https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=38BDF8)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0F172A?style=for-the-badge&logo=google&logoColor=38BDF8)
-
----
-### Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=gowtham8714&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gowtham8714&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=gowtham8714&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-  <a href="https://leetcode.com/u/gowthamallu_6/">
-    <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=transparent&font=Inter&ext=heatmap&border=0" width="460" alt="LeetCode Stats" />
-  </a>
+  <!---->
 </div>
+
+<p align="center"><sub>Gowtham Allu · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gowtham8714">GitSkins</a></sub></p>
