@@ -6,7 +6,7 @@
 
   <rect x="36" y="136" width="196" height="60" rx="10" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="52" y="160" fill="#38BDF8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">ACADEMICS</text>
-  <text x="52" y="182" fill="#E2E8F0" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="600">8.2 GPA · B.Tech CSE</text>
+<text x="52" y="182" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600">8.2 GPA · B.Tech CSE</text>
 
   <rect x="246" y="136" width="196" height="60" rx="10" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="262" y="160" fill="#38BDF8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">SOFTWARE</text>
