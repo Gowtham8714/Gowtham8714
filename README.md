@@ -5,9 +5,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/gowtham-allu-8113073b7/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/gowthamallu_6/"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=38BDF8" alt="LeetCode" /></a>
-  <a href="mailto:gowthamallu204@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <img src="https://github-stats-extended.vercel.app/api?username=Gowtham8714&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowtham8714&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top Languages" />
 </div>
 
 <br/>
