@@ -74,12 +74,7 @@ I build practical software and hardware prototypes—from Android utilities and 
 ### Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gowtham8714&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowtham8714&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=dark&font=Inter&ext=heatmap" width="460" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/gowthamallu_6/">
+    <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=dark&font=Inter&ext=heatmap" width="460" alt="LeetCode Stats" />
+  </a>
 </div>
