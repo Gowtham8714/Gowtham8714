@@ -26,20 +26,7 @@
 | **Academics** | 8.2 CGPA in B.Tech CSE (VIT-AP) · 922/1000 Intermediate (FIITJEE) · 451/500 Class X (CBSE) |
 
 ## 📊 GitHub & LeetCode Stats
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=gowtham8714&theme=github-dark&mode=dark" alt="gowtham8714's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=gowtham8714&theme=nightowl&hide_border=true&cache_seconds=86400" alt="gowtham8714's GitHub Streak" width="49%" />
-</p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=gowtham8714&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/gowthamallu_6/">
-    <img src="https://leetcard.jacoblin.cool/gowthamallu_6?theme=transparent&font=Inter&ext=heatmap&border=0" width="460" alt="LeetCode Stats" />
-  </a>
-</p>
 
 > ### Programming Languages
 <p align="center">
